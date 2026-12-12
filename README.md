@@ -2,7 +2,7 @@
 
 I build data and AI tools using AI-assisted ("vibe") coding, and I check the results the way I would check any other code: tests, small known-answer cases and a close look at the output.
 
-**What I work with:** Python (pandas, NumPy, matplotlib) · SQL · JavaScript · prompt engineering · Jupyter
+**What I work with:** Python (pandas, NumPy, matplotlib) · SQL · JavaScript · TypeScript and React Native · prompt engineering · Jupyter
 
 ## Projects
 
@@ -12,6 +12,7 @@ I build data and AI tools using AI-assisted ("vibe") coding, and I check the res
 | [options-wheel-analysis](https://github.com/CKillette/options-wheel-analysis) | Monte Carlo simulation of an options income strategy against buy-and-hold, in Python with a Jupyter notebook. Simulated data only. |
 | [options-premium-calculator](https://github.com/CKillette/options-premium-calculator) | Vanilla JavaScript calculator with unit tests, an SVG chart and a [live demo](https://ckillette.github.io/options-premium-calculator/). |
 | [prompt-engineering-playbook](https://github.com/CKillette/prompt-engineering-playbook) | Reusable prompt templates for analytics and coding work, with before/after examples and a way to test them. |
+| [react-native-patterns](https://github.com/CKillette/react-native-patterns) | Generic React Native + TypeScript patterns with mock data: typed models, tested logic, a debounced search hook and list components. |
 
 ## How I work with AI
 
